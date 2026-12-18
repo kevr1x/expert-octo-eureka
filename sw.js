@@ -1,4 +1,4 @@
-const CACHE_NAME = 'schedule-timer-v35';
+const CACHE_NAME = 'schedule-timer-v36';
 const ASSETS = [
   './',
   './index.html',
